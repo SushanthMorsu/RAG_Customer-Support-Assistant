@@ -1,0 +1,64 @@
+TechCorp Customer Support Knowledge Base
+
+Company Overview
+TechCorp provides cloud productivity software, API tools, and managed business support services. This knowledge base is used by the customer support assistant to answer common questions about accounts, billing, subscriptions, security, API usage, troubleshooting, and support escalation.
+
+Support Channels
+Customers can contact TechCorp support by email at support@techcorp.com. Standard support hours are Monday through Friday, 9:00 AM to 6:00 PM local business time. Enterprise customers may have extended support coverage based on their contract. For urgent account security issues, customers should contact support immediately and include the account email, organization name, and a short description of the issue.
+
+Account Login
+If a customer cannot log in, ask them to confirm that they are using the correct email address and password. They should try resetting their password from the login page if they see an invalid password message. If they do not receive a password reset email, they should check spam or junk folders and confirm that the email address belongs to an active TechCorp account.
+
+Password Reset
+To reset a password, go to the TechCorp login page and select Forgot Password. Enter the account email address and submit the request. TechCorp sends a password reset link to the registered email address. The reset link expires after 30 minutes. If the link expires, the customer can request a new one from the same page.
+
+Two-Factor Authentication
+Two-factor authentication, also called 2FA, can be enabled from Account Settings under Security. Customers can use an authenticator app to generate verification codes. After enabling 2FA, customers should save backup codes in a secure location. If a customer loses access to their authenticator app and backup codes, the issue must be escalated to support for identity verification.
+
+Account Security
+If a customer believes their account has been hacked or compromised, advise them to change their password immediately if they can still log in, revoke unknown sessions from Security Settings, and contact support@techcorp.com. Suspicious login activity, unauthorized account changes, data breach concerns, or fraud reports should be escalated to a human support specialist.
+
+Subscription Plans
+TechCorp offers Starter, Professional, and Enterprise plans. Starter is intended for individuals and small teams. Professional includes higher usage limits, collaboration features, priority email support, and advanced integrations. Enterprise includes custom usage limits, admin controls, single sign-on options, audit logs, dedicated onboarding, and contract-based support.
+
+Enterprise Plan
+The Enterprise plan includes organization-level administration, advanced security controls, single sign-on, audit logging, custom data retention options, priority support, onboarding assistance, and flexible usage limits. Exact pricing and contract terms depend on the customer's agreement with TechCorp. Questions about custom pricing should be routed to the sales or account team.
+
+Billing Cycle
+Subscriptions can be billed monthly or annually depending on the selected plan. Billing details are available in Account Settings under Billing. Customers can update payment methods, view invoices, and check renewal dates from the Billing page. If a payment fails, TechCorp may retry the payment and notify the account owner by email.
+
+Invoices and Receipts
+Invoices are available in Account Settings under Billing. Customers with admin permissions can download invoices and receipts. If an invoice is missing or shows incorrect business details, the customer should update the billing profile and contact support if a corrected invoice is required.
+
+Refunds
+Refund eligibility depends on the customer's plan, billing terms, and purchase date. Refund requests should be handled carefully and may require human review. If a customer asks for a refund, cancellation exception, charge reversal, or billing dispute, escalate the issue to a support specialist.
+
+Cancellation
+Customers can cancel a paid subscription from Account Settings under Billing. Cancellation stops automatic renewal at the end of the current billing period unless the contract states otherwise. Enterprise cancellations may require review of the signed agreement and should be directed to the account team.
+
+API Keys
+API keys can be created and revoked from Developer Settings. Customers should keep API keys private and should never share them in chat, email, source code, screenshots, or public repositories. If an API key is exposed, the customer should revoke it immediately and create a new key.
+
+API Rate Limits
+API rate limits depend on the customer's plan. A 429 error means the client has sent too many requests in a short time. Customers should retry requests with exponential backoff, reduce request frequency, cache repeated responses where appropriate, and check whether their plan supports higher limits.
+
+API Authentication
+TechCorp APIs require authentication using a valid API key. Requests without a key, with an expired key, or with a revoked key may return 401 Unauthorized. Requests from accounts without permission for a resource may return 403 Forbidden. Customers should verify that the key belongs to the correct workspace and has the necessary permissions.
+
+Common API Errors
+A 400 error usually means the request is malformed or required parameters are missing. A 401 error means authentication failed. A 403 error means the account does not have access to the requested resource. A 404 error means the resource was not found. A 429 error means rate limits were exceeded. A 500 error means TechCorp had an internal service problem and the customer should retry later or contact support if it continues.
+
+Data Privacy
+TechCorp stores customer data according to its privacy and data retention policies. Customers can request data export or deletion through account settings where available. Legal, compliance, lawsuit, subpoena, fraud, or data breach questions should be escalated to a human specialist.
+
+Troubleshooting Slow Performance
+If the product is slow, ask the customer to refresh the page, check internet connectivity, try another browser, clear cache, and confirm whether the issue affects all users or only one user. If multiple users are affected or there is a service outage, advise the customer to contact support and include timestamps, screenshots, browser details, and affected workspace information.
+
+File Upload Issues
+If file upload fails, customers should check file size, file type, network stability, and available storage limits. They should retry using a supported browser and avoid closing the page during upload. If uploads continue to fail, the customer should provide the file type, approximate file size, error message, and time of failure.
+
+Human Escalation
+Escalate to human support when the customer mentions legal action, lawsuits, fraud, hacked accounts, data breach concerns, urgent business impact, refund disputes, billing disputes, account suspension, security lockout, or requests to speak to a manager, supervisor, real person, or human agent.
+
+Answering Guidance
+The assistant should answer only from the information in this knowledge base. If the available context does not contain enough information, the assistant should say that it does not have enough information and suggest contacting support@techcorp.com. The assistant should not invent pricing, legal terms, private account details, or policy exceptions.
